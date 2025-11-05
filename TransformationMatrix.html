@@ -1,0 +1,967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<meta name="copyright" content="(C) Copyright 2025" />
+<meta name="DC.rights.owner" content="(C) Copyright 2025" />
+<meta name="generator" content="DITA-OT" /><meta name="DC.type" content="topic" />
+<meta name="DC.title" content="TransformationMatrix" />
+<meta name="DC.format" content="XHTML" />
+<meta name="DC.identifier" content="d1e128887" />
+<link rel="stylesheet" type="text/css" href="commonltr.css" />
+<title>TransformationMatrix</title>
+<link rel="stylesheet" type="text/css" href="styles/main.css" />
+<script type="text/javascript" src="scripts/main.js"></script>
+</head>
+<body id="d1e128887">
+
+   <h1 class="title topictitle1" id="ariaid-title1">
+      <span class="keyword">TransformationMatrix</span>
+   </h1>
+
+   <div class="body">
+      <p class="p description">A transformation matrix.</p>
+
+      <p class="p quicklinks">
+         Go to <strong class="ph b">
+            <a class="xref" href="#d1e128887__iProps">Property Listing</a>
+         </strong> | <strong class="ph b">
+            <a class="xref" href="#d1e128887__iMethods">Method Listing</a>
+         </strong>
+      </p>
+
+      <div class="section"><h2 class="title sectiontitle">Methods:</h2>
+         
+         <p class="p">
+            <a class="xref" href="#d1e128887__d1e129039">catenateMatrix</a>,  <a class="xref" href="#d1e128887__d1e129062">changeCoordinates</a>,  <a class="xref" href="#d1e128887__d1e129089">getElements</a>,  <a class="xref" href="#d1e128887__d1e129101">invertMatrix</a>,  <a class="xref" href="#d1e128887__d1e129111">rotateMatrix</a>,  <a class="xref" href="#d1e128887__d1e129155">scaleMatrix</a>,  <a class="xref" href="#d1e128887__d1e129188">shearMatrix</a>,  <a class="xref" href="#d1e128887__d1e129221">toSource</a>,  <a class="xref" href="#d1e128887__d1e129231">toSpecifier</a>,  <a class="xref" href="#d1e128887__d1e129241">translateMatrix</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Objects:</h2>
+         
+         <p class="p">
+            <a class="xref" href="Boolean.html#d1e4783">Boolean</a>, <a class="xref" href="Number.html#d1e4548">Number</a>, <a class="xref" href="Object.html#d1e538">Object</a>, <a class="xref" href="String.html#d1e3790">String</a>, </p>
+
+      </div>
+
+      <div class="section" id="d1e128887__iProps"><h2 class="title sectiontitle">Property Listing</h2>
+         
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all"><colgroup><col style="width:20%" /><col style="width:10%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e137">
+                        <p class="p">Property</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e143">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e149">
+                        <p class="p">Access</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e155">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">clockwiseShearAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The shear angle of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">counterclockwiseRotationAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The rotation angle of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">horizontalScaleFactor</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The horizontal scale factor of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">horizontalTranslation</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The horizontal translation of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">index</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The index of the TransformationMatrix within its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">isValid</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">Returns true if the object specifier resolves to valid objects.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">matrixMapping</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Arrays of 2 Reals.</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The mapping the transformation matrix performs on the unit triangle. Can return: Array of Array of 2 Arrays of 2 Reals.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">matrixValues</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The values of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">name</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The name of the TransformationMatrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">parent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Application.html#d1e26419">Application</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The parent of the TransformationMatrix (a Application).</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">properties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">A property that allows setting of several properties at the same time.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">verticalScaleFactor</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The vertical scale factor of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e137 ">
+                        <p class="p clip_button">verticalTranslation</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e143 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e149 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e155 ">
+                        <p class="p description">The vertical translation of the transformation matrix.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section" id="d1e128887__iMethods"><h2 class="title sectiontitle">Method Listing</h2>
+         
+         <p class="p methodName" id="d1e128887__d1e129039">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">catenateMatrix</strong> (withMatrix:<em class="ph i">TransformationMatrix</em>)</p>
+
+         <p class="p description">Multiply the transformation matrix by another.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e615">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e621">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e627">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e615 ">
+                        <p class="p">withMatrix</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e621 ">
+                        <p class="p">
+                           <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e627 ">
+                        <p class="p description">The right hand matrix factor</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e128887__d1e129062">
+            <a class="xref" href="Number.html#d1e4548">Number</a>
+            <strong class="ph b clip_button">changeCoordinates</strong> (point:<em class="ph i">Array of Number</em>)</p>
+
+         <p class="p description">Multiply the point by the matrix.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e696">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e702">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e708">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e696 ">
+                        <p class="p">point</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e702 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e708 ">
+                        <p class="p description">The point to transform</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e128887__d1e129089">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">getElements</strong> ()</p>
+
+         <p class="p description">Resolves the object specifier, creating an array of object references.</p>
+
+         <p class="p methodName" id="d1e128887__d1e129101">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">invertMatrix</strong> ()</p>
+
+         <p class="p description">Invert the transformation matrix.</p>
+
+         <p class="p methodName" id="d1e128887__d1e129111">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">rotateMatrix</strong> (byAngle:<em class="ph i">Number</em>, byCosine:<em class="ph i">Number</em>, bySine:<em class="ph i">Number</em>)</p>
+
+         <p class="p description">Rotate the transformation matrix.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e813">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e819">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e825">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e813 ">
+                        <p class="p">byAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e819 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e825 ">
+                        <p class="p description">The counterclockwise rotation angle (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e813 ">
+                        <p class="p">byCosine</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e819 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e825 ">
+                        <p class="p description">The cosine of the desired rotation (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e813 ">
+                        <p class="p">bySine</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e819 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e825 ">
+                        <p class="p description">The sine of the desired rotation (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e128887__d1e129155">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">scaleMatrix</strong> (horizontallyBy:<em class="ph i">Number</em>, verticallyBy:<em class="ph i">Number</em>)</p>
+
+         <p class="p description">Scale the transformation matrix.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e946">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e952">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e958">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e946 ">
+                        <p class="p">horizontallyBy</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e952 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e958 ">
+                        <p class="p description">The horizontal scale factor (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e946 ">
+                        <p class="p">verticallyBy</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e952 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e958 ">
+                        <p class="p description">The vertical scale factor (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e128887__d1e129188">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">shearMatrix</strong> (byAngle:<em class="ph i">Number</em>, bySlope:<em class="ph i">Number</em>)</p>
+
+         <p class="p description">Shear the transformation matrix.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e1055">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e1061">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e1067">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1055 ">
+                        <p class="p">byAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1061 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1067 ">
+                        <p class="p description">The horizontal shear angle (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1055 ">
+                        <p class="p">bySlope</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1061 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1067 ">
+                        <p class="p description">The horizontal shear slope (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e128887__d1e129221">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSource</strong> ()</p>
+
+         <p class="p description">Generates a string which, if executed, will return the TransformationMatrix.</p>
+
+         <p class="p methodName" id="d1e128887__d1e129231">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSpecifier</strong> ()</p>
+
+         <p class="p description">Retrieves the object specifier.</p>
+
+         <p class="p methodName" id="d1e128887__d1e129241">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">translateMatrix</strong> (horizontallyBy:<em class="ph i">Number</em>, verticallyBy:<em class="ph i">Number</em>)</p>
+
+         <p class="p description">Translate the transformation matrix.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e1190">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e1196">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d22381e1202">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1190 ">
+                        <p class="p">horizontallyBy</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1196 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1202 ">
+                        <p class="p description">The horizontal translation distance (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1190 ">
+                        <p class="p">verticallyBy</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1196 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d22381e1202 ">
+                        <p class="p description">The vertical translation distance (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Return</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129319">add</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FormField.html#d1e76570">FormField</a>.<a class="xref" href="FormField.html#d1e76570__d1e79136">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Button.html#d1e79471">Button</a>.<a class="xref" href="Button.html#d1e79471__d1e82184">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Spread.html#d1e95877">Spread</a>.<a class="xref" href="Spread.html#d1e95877__d1e96912">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Page.html#d1e97303">Page</a>.<a class="xref" href="Page.html#d1e97303__d1e98139">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PageItem.html#d1e99644">PageItem</a>.<a class="xref" href="PageItem.html#d1e99644__d1e102233">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Oval.html#d1e102569">Oval</a>.<a class="xref" href="Oval.html#d1e102569__d1e105125">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Rectangle.html#d1e105546">Rectangle</a>.<a class="xref" href="Rectangle.html#d1e105546__d1e108102">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GraphicLine.html#d1e108523">GraphicLine</a>.<a class="xref" href="GraphicLine.html#d1e108523__d1e111038">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Polygon.html#d1e111460">Polygon</a>.<a class="xref" href="Polygon.html#d1e111460__d1e114016">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Group.html#d1e114464">Group</a>.<a class="xref" href="Group.html#d1e114464__d1e116912">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Image.html#d1e117350">Image</a>.<a class="xref" href="Image.html#d1e117350__d1e119061">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="EPS.html#d1e119397">EPS</a>.<a class="xref" href="EPS.html#d1e119397__d1e121024">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PDF.html#d1e121359">PDF</a>.<a class="xref" href="PDF.html#d1e121359__d1e122972">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="WMF.html#d1e123307">WMF</a>.<a class="xref" href="WMF.html#d1e123307__d1e124869">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="PICT.html#d1e125205">PICT</a>.<a class="xref" href="PICT.html#d1e125205__d1e126767">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Graphic.html#d1e127102">Graphic</a>.<a class="xref" href="Graphic.html#d1e127102__d1e128552">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImportedPage.html#d1e132636">ImportedPage</a>.<a class="xref" href="ImportedPage.html#d1e132636__d1e134191">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextFrame.html#d1e239170">TextFrame</a>.<a class="xref" href="TextFrame.html#d1e239170__d1e242106">transformValuesOf</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129101">invertMatrix</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129039">catenateMatrix</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129089">getElements</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129434">anyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129454">everyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129533">itemByRange</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129619">nextItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129642">previousItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129477">item</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129296">[]</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129510">itemByName</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129467">firstItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129598">lastItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrices.html#d1e129277">TransformationMatrices</a>.<a class="xref" href="TransformationMatrices.html#d1e129277__d1e129608">middleItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129111">rotateMatrix</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129155">scaleMatrix</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129188">shearMatrix</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>.<a class="xref" href="TransformationMatrix.html#d1e128887__d1e129241">translateMatrix</a>()</p>
+
+      </div>
+
+   </div>
+
+</body>
+</html>

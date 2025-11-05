@@ -1,0 +1,3428 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<meta name="copyright" content="(C) Copyright 2025" />
+<meta name="DC.rights.owner" content="(C) Copyright 2025" />
+<meta name="generator" content="DITA-OT" /><meta name="DC.type" content="topic" />
+<meta name="DC.title" content="Image" />
+<meta name="DC.relation" scheme="URI" content="PageItem.html" />
+<meta name="DC.format" content="XHTML" />
+<meta name="DC.identifier" content="d1e117350" />
+<link rel="stylesheet" type="text/css" href="commonltr.css" />
+<title>Image</title>
+<link rel="stylesheet" type="text/css" href="styles/main.css" />
+<script type="text/javascript" src="scripts/main.js"></script>
+</head>
+<body id="d1e117350">
+
+   <h1 class="title topictitle1" id="ariaid-title1">
+      <span class="keyword">Image</span>
+   </h1>
+
+   <div class="body">
+      <p class="p description">An imported bitmap image in any bitmap file format (including TIFF, JPEG, or GIF).</p>
+
+      <p class="p quicklinks">
+         Go to <strong class="ph b">
+            <a class="xref" href="#d1e117350__iProps">Property Listing</a>
+         </strong> | <strong class="ph b">
+            <a class="xref" href="#d1e117350__iMethods">Method Listing</a>
+         </strong>
+      </p>
+
+      <div class="section"><h2 class="title sectiontitle">Methods:</h2>
+         
+         <p class="p">
+            <a class="xref" href="#d1e117350__d1e117934">applyObjectStyle</a>,  <a class="xref" href="#d1e117350__d1e117976">autoTag</a>,  <a class="xref" href="#d1e117350__d1e117981">changeObject</a>,  <a class="xref" href="#d1e117350__d1e118006">clearObjectStyleOverrides</a>,  <a class="xref" href="#d1e117350__d1e118011">detach</a>,  <a class="xref" href="#d1e117350__d1e118017">duplicate</a>,  <a class="xref" href="#d1e117350__d1e118086">exportFile</a>,  <a class="xref" href="#d1e117350__d1e118169">exportForWeb</a>,  <a class="xref" href="#d1e117350__d1e118194">extractLabel</a>,  <a class="xref" href="#d1e117350__d1e118217">findObject</a>,  <a class="xref" href="#d1e117350__d1e118242">fit</a>,  <a class="xref" href="#d1e117350__d1e118261">flipItem</a>,  <a class="xref" href="#d1e117350__d1e118301">getElements</a>,  <a class="xref" href="#d1e117350__d1e118313">insertLabel</a>,  <a class="xref" href="#d1e117350__d1e118341">markup</a>,  <a class="xref" href="#d1e117350__d1e118359">move</a>,  <a class="xref" href="#d1e117350__d1e118423">override</a>,  <a class="xref" href="#d1e117350__d1e118447">place</a>,  <a class="xref" href="#d1e117350__d1e118494">placeXML</a>,  <a class="xref" href="#d1e117350__d1e118512">redefineScaling</a>,  <a class="xref" href="#d1e117350__d1e118532">reframe</a>,  <a class="xref" href="#d1e117350__d1e118577">remove</a>,  <a class="xref" href="#d1e117350__d1e118582">removeOverride</a>,  <a class="xref" href="#d1e117350__d1e118588">resize</a>,  <a class="xref" href="#d1e117350__d1e118745">resolve</a>,  <a class="xref" href="#d1e117350__d1e118830">store</a>,  <a class="xref" href="#d1e117350__d1e118863">toSource</a>,  <a class="xref" href="#d1e117350__d1e118873">toSpecifier</a>,  <a class="xref" href="#d1e117350__d1e118883">transform</a>,  <a class="xref" href="#d1e117350__d1e119013">transformAgain</a>,  <a class="xref" href="#d1e117350__d1e119025">transformAgainIndividually</a>,  <a class="xref" href="#d1e117350__d1e119037">transformSequenceAgain</a>,  <a class="xref" href="#d1e117350__d1e119049">transformSequenceAgainIndividually</a>,  <a class="xref" href="#d1e117350__d1e119061">transformValuesOf</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Objects:</h2>
+         
+         <p class="p">
+            <a class="xref" href="Boolean.html#d1e4783">Boolean</a>, <a class="xref" href="ClippingPathSettings.html#d1e146723">ClippingPathSettings</a>, <a class="xref" href="ContentTransparencySetting.html#d1e176003">ContentTransparencySetting</a>, <a class="xref" href="DisplaySettingOptions.html#d1e49510">DisplaySettingOptions</a>, <a class="xref" href="FillTransparencySetting.html#d1e174020">FillTransparencySetting</a>, <a class="xref" href="Flip.html#d1e61896">Flip</a>, <a class="xref" href="Graphic.html#d1e127102">Graphic</a>, <a class="xref" href="GraphicLayerOption.html#d1e146979">GraphicLayerOption</a>, <a class="xref" href="Guide.html#d1e129881">Guide</a>, <a class="xref" href="ImageIOPreference.html#d1e146601">ImageIOPreference</a>, <a class="xref" href="Link.html#d1e135642">Link</a>, <a class="xref" href="Movie.html#d1e83208">Movie</a>, <a class="xref" href="Number.html#d1e4548">Number</a>, <a class="xref" href="Object.html#d1e538">Object</a>, <a class="xref" href="ObjectStyle.html#d1e136708">ObjectStyle</a>, <a class="xref" href="PageItem.html#d1e99644">PageItem</a>, <a class="xref" href="Profile.html#d1e62705">Profile</a>, <a class="xref" href="RenderingIntent.html#d1e61640">RenderingIntent</a>, <a class="xref" href="Sound.html#d1e84576">Sound</a>, <a class="xref" href="String.html#d1e3790">String</a>, <a class="xref" href="StrokeTransparencySetting.html#d1e173770">StrokeTransparencySetting</a>, <a class="xref" href="Swatch.html#d1e41237">Swatch</a>, <a class="xref" href="TextWrapPreference.html#d1e130653">TextWrapPreference</a>, <a class="xref" href="TransparencySetting.html#d1e173519">TransparencySetting</a>, <a class="xref" href="XMLItem.html#d1e286869">XMLItem</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Preferences:</h2>
+         
+         <p class="p">
+            <a class="xref" href="GraphicLayerOption.html#d1e146979">GraphicLayerOption</a>, <a class="xref" href="ImageIOPreference.html#d1e146601">ImageIOPreference</a>, <a class="xref" href="TextWrapPreference.html#d1e130653">TextWrapPreference</a>
+         </p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Hierarchy:</h2>
+         
+         <p class="p">Superclass: 
+									<a class="xref" href="Graphic.html#d1e127102">Graphic</a>
+         </p>
+
+         <p class="p">Class: Image</p>
+
+      </div>
+
+      <div class="section" id="d1e117350__iProps"><h2 class="title sectiontitle">Property Listing</h2>
+         
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table" frame="border" border="1" rules="all"><colgroup><col style="width:20%" /><col style="width:10%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e363">
+                        <p class="p">Property</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e369">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e375">
+                        <p class="p">Access</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e381">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">absoluteFlip</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Flip.html#d1e61896">Flip</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">Flip.BOTH</p>
+
+                        <p class="p enumInPTable clip_button">Flip.HORIZONTAL</p>
+
+                        <p class="p enumInPTable clip_button">Flip.HORIZONTAL_AND_VERTICAL</p>
+
+                        <p class="p enumInPTable clip_button">Flip.NONE</p>
+
+                        <p class="p enumInPTable clip_button">Flip.VERTICAL</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Indicates whether the Image has been flipped independently of its parent object and, if yes, the direction in which the Image was flipped.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">absoluteHorizontalScale</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The horizontal scale of the Image relative to its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">absoluteRotationAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The rotation angle of the Image relative to its containing object. (Range: -360 to 360)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">absoluteShearAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The skewing angle of the Image relative to its containing object. (Range: -360 to 360)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">absoluteVerticalScale</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The vertical scale of the Image relative to its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">actualPpi</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The native resolution of a placed graphic.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">allowOverrides</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">If true, the master page item can be overridden.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">appliedObjectStyle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="ObjectStyle.html#d1e136708">ObjectStyle</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The object style applied to the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">associatedXMLElement</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="XMLItem.html#d1e286869">XMLItem</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The XML element associated with the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">clippingPath</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="ClippingPathSettings.html#d1e146723">ClippingPathSettings</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Clipping path settings.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">contentTransparencySettings</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="ContentTransparencySetting.html#d1e176003">ContentTransparencySetting</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Transparency settings for the content of the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">effectivePpi</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The resolution of a graphic after it has been resized.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">fillColor</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Swatch.html#d1e41237">Swatch</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The swatch (color, gradient, tint, or mixed ink) applied to the fill of the Image. . Can also accept: String.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">fillTint</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a> (range 0 - 100)</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The percent of tint to use in the Image's fill color. (To specify a tint percent, use a number in the range of 0 to 100; to use the inherited or overridden value, use -1.)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">fillTransparencySettings</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="FillTransparencySetting.html#d1e174020">FillTransparencySetting</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Transparency settings for the fill applied to the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">flip</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Flip.html#d1e61896">Flip</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">Flip.BOTH</p>
+
+                        <p class="p enumInPTable clip_button">Flip.HORIZONTAL</p>
+
+                        <p class="p enumInPTable clip_button">Flip.HORIZONTAL_AND_VERTICAL</p>
+
+                        <p class="p enumInPTable clip_button">Flip.NONE</p>
+
+                        <p class="p enumInPTable clip_button">Flip.VERTICAL</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The direction in which to flip the printed image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">geometricBounds</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The bounds of the Image excluding the stroke width, in the format [y1, x1, y2, x2], which give the coordinates of the top-left and bottom-right corners of the bounding box.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">graphicLayerOptions</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="GraphicLayerOption.html#d1e146979">GraphicLayerOption</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Graphic layer option settings. </p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">horizontalScale</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The horizontal scaling applied to the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">id</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The unique ID of the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">imageIOPreferences</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="ImageIOPreference.html#d1e146601">ImageIOPreference</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The image I/O preference properties that define preferences for importing images. </p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">imageRenderingIntent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="RenderingIntent.html#d1e61640">RenderingIntent</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">RenderingIntent.ABSOLUTE_COLORIMETRIC</p>
+
+                        <p class="p enumInPTable clip_button">RenderingIntent.PERCEPTUAL</p>
+
+                        <p class="p enumInPTable clip_button">RenderingIntent.RELATIVE_COLORIMETRIC</p>
+
+                        <p class="p enumInPTable clip_button">RenderingIntent.SATURATION</p>
+
+                        <p class="p enumInPTable clip_button">RenderingIntent.USE_COLOR_SETTINGS</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The rendering intent override applied to the image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">imageTypeName</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The type of the image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">index</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The index of the Image within its containing object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">isValid</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Returns true if the object specifier resolves to valid objects.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">itemLink</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Link.html#d1e135642">Link</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The source file of the link.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">label</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">A property that can be set to any string.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">localDisplaySetting</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="DisplaySettingOptions.html#d1e49510">DisplaySettingOptions</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">DisplaySettingOptions.DEFAULT_VALUE</p>
+
+                        <p class="p enumInPTable clip_button">DisplaySettingOptions.HIGH_QUALITY</p>
+
+                        <p class="p enumInPTable clip_button">DisplaySettingOptions.OPTIMIZED</p>
+
+                        <p class="p enumInPTable clip_button">DisplaySettingOptions.TYPICAL</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Display performance options for the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">nonprinting</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">If true, the Image does not print.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">overprintFill</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">If true, the Image's fill color overprints any underlying objects. If false, the fill color knocks out the underlying colors.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">overridden</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">If true, the object originated on a master spread and was overridden. If false, the object either originated on a master spread and was not overridden, or the object did not originate on a master page.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">overriddenMasterPageItem</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Graphic.html#d1e127102">Graphic</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Guide.html#d1e129881">Guide</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Movie.html#d1e83208">Movie</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PageItem.html#d1e99644">PageItem</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Sound.html#d1e84576">Sound</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">An object that originated on a master page and has been overridden. Can return: PageItem, Guide, Graphic, Movie or Sound.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">parent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="GraphicLine.html#d1e108523">GraphicLine</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Group.html#d1e114464">Group</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Oval.html#d1e102569">Oval</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Polygon.html#d1e111460">Polygon</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Rectangle.html#d1e105546">Rectangle</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Sound.html#d1e84576">Sound</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="State.html#d1e82605">State</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="XMLElement.html#d1e281317">XMLElement</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Movie.html#d1e83208">Movie</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="PageItem.html#d1e99644">PageItem</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The parent of the Image (a PageItem, Oval, Rectangle, Polygon, GraphicLine, State, Group, Sound, XMLElement or Movie).</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">profile</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Profile.html#d1e62705">Profile</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">Profile.NO_CMS</p>
+
+                        <p class="p enumInPTable clip_button">Profile.POSTSCRIPT_CMS</p>
+
+                        <p class="p enumInPTable clip_button">Profile.USE_DOCUMENT</p>
+
+                        <p class="p enumInPTable clip_button">Profile.WORKING</p>
+
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The color profile. Can return: Profile enumerator or String.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">profileList</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">A list of valid RGB profiles.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">properties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">A property that allows setting of several properties at the same time.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">rotationAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The rotatation angle of the Image. (Range: -360 to 360) </p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">shearAngle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The skewing angle applied to the Image. (Range: -360 to 360)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">space</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The color space.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">strokeTransparencySettings</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="StrokeTransparencySetting.html#d1e173770">StrokeTransparencySetting</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Transparency settings for the stroke.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">textWrapPreferences</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="TextWrapPreference.html#d1e130653">TextWrapPreference</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The text wrap preference properties that define the default formatting for wrapping text around objects.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">transparencySettings</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="TransparencySetting.html#d1e173519">TransparencySetting</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">readonly</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">Transparency settings.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">verticalScale</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The vertical scaling applied to the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e363 ">
+                        <p class="p clip_button">visibleBounds</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e369 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e375 ">
+                        <p class="p">read/write</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e381 ">
+                        <p class="p description">The bounds of the Image including the stroke width, in the format [y1, x1, y2, x2], which give the coordinates of the top-left and bottom-right corners of the bounding box.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section" id="d1e117350__iMethods"><h2 class="title sectiontitle">Method Listing</h2>
+         
+         <p class="p methodName" id="d1e117350__d1e117934">undefined <strong class="ph b clip_button">applyObjectStyle</strong> (using:<em class="ph i">ObjectStyle</em>, [clearingOverrides:<em class="ph i">Boolean</em>=Boolean], [clearingOverridesThroughRootObjectStyle:<em class="ph i">Boolean</em>=Boolean])</p>
+
+         <p class="p description">Applies the specified object style.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2025">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2031">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2037">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2025 ">
+                        <p class="p">using</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2031 ">
+                        <p class="p">
+                           <a class="xref" href="ObjectStyle.html#d1e136708">ObjectStyle</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2037 ">
+                        <p class="p description">The object style to apply.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2025 ">
+                        <p class="p">clearingOverrides</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2031 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2037 ">
+                        <p class="p description">If true, clears the Image's existing attributes before applying the style. (Optional)</p>
+
+                        <p class="p"> (default: true)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2025 ">
+                        <p class="p">clearingOverridesThroughRootObjectStyle</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2031 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2037 ">
+                        <p class="p description">If true, clears attributes and formatting applied to the Image that are not defined in the object style. (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e117976">undefined <strong class="ph b clip_button">autoTag</strong> ()</p>
+
+         <p class="p description">Tag the object or the parent story using default tags defined in XML preference.</p>
+
+         <p class="p methodName" id="d1e117350__d1e117981">
+            <a class="xref" href="PageItem.html#d1e99644">PageItem</a>
+            <strong class="ph b clip_button">changeObject</strong> (reverseOrder:<em class="ph i">Boolean</em>)</p>
+
+         <p class="p description">Finds objects that match the find what value and replace the objects with the change to value.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2171">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2177">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2183">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2171 ">
+                        <p class="p">reverseOrder</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2177 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2183 ">
+                        <p class="p description">If true, returns the results in reverse order. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118006">undefined <strong class="ph b clip_button">clearObjectStyleOverrides</strong> ()</p>
+
+         <p class="p description">Clear overrides for object style</p>
+
+         <p class="p methodName" id="d1e117350__d1e118011">undefined <strong class="ph b clip_button">detach</strong> ()</p>
+
+         <p class="p description">Detaches an overridden master page item from the master page.</p>
+
+         <p class="p methodName" id="d1e117350__d1e118017">
+            <a class="xref" href="PageItem.html#d1e99644">PageItem</a>
+            <strong class="ph b clip_button">duplicate</strong> (to:<em class="ph i">Array of Varies  2 Units Page Spread Layer</em>, by:<em class="ph i">Array of Number String</em>)</p>
+
+         <p class="p description">Duplicates the Image at the specified location or offset.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2273">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2279">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2285">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2273 ">
+                        <p class="p">to</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2279 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Units</p>
+
+                        <p class="p">
+                           <a class="xref" href="Page.html#d1e97303">Page</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Spread.html#d1e95877">Spread</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Layer.html#d1e95098">Layer</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2285 ">
+                        <p class="p description">The location of the new Image, specified in coordinates in the format [x, y]. Can accept: Array of 2 Units, Spread, Page or Layer. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2273 ">
+                        <p class="p">by</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2279 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2285 ">
+                        <p class="p description">Amount by which to offset the new Image from the original Image's position. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118086">undefined <strong class="ph b clip_button">exportFile</strong> (format:<em class="ph i">Varies ExportFormat String</em>, to:<em class="ph i">File</em>, [showingOptions:<em class="ph i">Boolean</em>=Boolean], using:<em class="ph i">PDFExportPreset</em>, versionComments:<em class="ph i">String</em>, [forceSave:<em class="ph i">Boolean</em>=Boolean])</p>
+
+         <p class="p description">Exports the object(s) to a file.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2427">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2433">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2439">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2427 ">
+                        <p class="p">format</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2433 ">
+                        <p class="p">
+                           <a class="xref" href="ExportFormat.html#d1e51508">ExportFormat</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.EPS_TYPE</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.INCOPY_DOCUMENT</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.INCOPY_MARKUP</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.INDESIGN_INTERCHANGE</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.INDESIGN_MARKUP</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.INDESIGN_SNIPPET</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.JPG</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.PDF_TYPE</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.PNG_FORMAT</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.RTF</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.TAGGED_TEXT</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.TEXT_TYPE</p>
+
+                        <p class="p enumInPTable clip_button">ExportFormat.XML</p>
+
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2439 ">
+                        <p class="p description">The export format, specified as an enumeration value or as an extension that appears in the Save as type or Format menu in the Export dialog. Can accept: ExportFormat enumerator or String.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2427 ">
+                        <p class="p">to</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2433 ">
+                        <p class="p">
+                           <a class="xref" href="File.html#d1e5280">File</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2439 ">
+                        <p class="p description">The path to the export file.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2427 ">
+                        <p class="p">showingOptions</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2433 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2439 ">
+                        <p class="p description">If true, displays the export options dialog. (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2427 ">
+                        <p class="p">using</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2433 ">
+                        <p class="p">
+                           <a class="xref" href="PDFExportPreset.html#d1e148771">PDFExportPreset</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2439 ">
+                        <p class="p description">The export style. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2427 ">
+                        <p class="p">versionComments</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2433 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2439 ">
+                        <p class="p description">The comment for this version. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2427 ">
+                        <p class="p">forceSave</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2433 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2439 ">
+                        <p class="p description">If true, forcibly saves a version. (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118169">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">exportForWeb</strong> (to:<em class="ph i">File</em>)</p>
+
+         <p class="p description">Exports the Image for the web.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2687">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2693">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2699">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2687 ">
+                        <p class="p">to</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2693 ">
+                        <p class="p">
+                           <a class="xref" href="File.html#d1e5280">File</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2699 ">
+                        <p class="p description">The full path name of the exported file.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118194">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">extractLabel</strong> (key:<em class="ph i">String</em>)</p>
+
+         <p class="p description">Gets the label value associated with the specified key.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2768">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2774">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2780">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2768 ">
+                        <p class="p">key</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2774 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2780 ">
+                        <p class="p description">The key.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118217">
+            <a class="xref" href="PageItem.html#d1e99644">PageItem</a>
+            <strong class="ph b clip_button">findObject</strong> (reverseOrder:<em class="ph i">Boolean</em>)</p>
+
+         <p class="p description">Finds objects that match the find what value.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2848">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2854">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2860">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2848 ">
+                        <p class="p">reverseOrder</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2854 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2860 ">
+                        <p class="p description">If true, returns the results in reverse order. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118242">undefined <strong class="ph b clip_button">fit</strong> (given:<em class="ph i">FitOptions</em>)</p>
+
+         <p class="p description">Applies the specified fit option to content in a frame.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2925">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2931">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e2937">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2925 ">
+                        <p class="p">given</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2931 ">
+                        <p class="p">
+                           <a class="xref" href="FitOptions.html#d1e49568">FitOptions</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">FitOptions.APPLY_FRAME_FITTING_OPTIONS</p>
+
+                        <p class="p enumInPTable clip_button">FitOptions.CENTER_CONTENT</p>
+
+                        <p class="p enumInPTable clip_button">FitOptions.CONTENT_TO_FRAME</p>
+
+                        <p class="p enumInPTable clip_button">FitOptions.FILL_PROPORTIONALLY</p>
+
+                        <p class="p enumInPTable clip_button">FitOptions.FRAME_TO_CONTENT</p>
+
+                        <p class="p enumInPTable clip_button">FitOptions.PROPORTIONALLY</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e2937 ">
+                        <p class="p description">The fit option to use.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118261">undefined <strong class="ph b clip_button">flipItem</strong> (given:<em class="ph i">Flip</em>, around:<em class="ph i">Array of Varies  2 Units AnchorPoint</em>)</p>
+
+         <p class="p description">Flips the Image.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3023">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3029">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3035">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3023 ">
+                        <p class="p">given</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3029 ">
+                        <p class="p">
+                           <a class="xref" href="Flip.html#d1e61896">Flip</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">Flip.BOTH</p>
+
+                        <p class="p enumInPTable clip_button">Flip.HORIZONTAL</p>
+
+                        <p class="p enumInPTable clip_button">Flip.HORIZONTAL_AND_VERTICAL</p>
+
+                        <p class="p enumInPTable clip_button">Flip.NONE</p>
+
+                        <p class="p enumInPTable clip_button">Flip.VERTICAL</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3035 ">
+                        <p class="p description">The axis around which to flip the Image.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3023 ">
+                        <p class="p">around</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3029 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Units</p>
+
+                        <p class="p">
+                           <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_RIGHT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.LEFT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.RIGHT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_RIGHT_ANCHOR</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3035 ">
+                        <p class="p description">The point around which to flip the Image. Can accept: Array of 2 Units or AnchorPoint enumerator. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118301">
+            <a class="xref" href="Image.html#d1e117350">Image</a>
+            <strong class="ph b clip_button">getElements</strong> ()</p>
+
+         <p class="p description">Resolves the object specifier, creating an array of object references.</p>
+
+         <p class="p methodName" id="d1e117350__d1e118313">undefined <strong class="ph b clip_button">insertLabel</strong> (key:<em class="ph i">String</em>, value:<em class="ph i">String</em>)</p>
+
+         <p class="p description">Sets the label to the value associated with the specified key.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3192">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3198">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3204">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3192 ">
+                        <p class="p">key</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3198 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3204 ">
+                        <p class="p description">The key.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3192 ">
+                        <p class="p">value</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3198 ">
+                        <p class="p">
+                           <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3204 ">
+                        <p class="p description">The value.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118341">undefined <strong class="ph b clip_button">markup</strong> (using:<em class="ph i">XMLElement</em>)</p>
+
+         <p class="p description">Associates the page item with the specified XML element while preserving existing content.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3294">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3300">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3306">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3294 ">
+                        <p class="p">using</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3300 ">
+                        <p class="p">
+                           <a class="xref" href="XMLElement.html#d1e281317">XMLElement</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3306 ">
+                        <p class="p description">The XML element.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118359">undefined <strong class="ph b clip_button">move</strong> (to:<em class="ph i">Array of Varies  2 Units Page Spread Layer</em>, by:<em class="ph i">Array of Number String</em>)</p>
+
+         <p class="p description">Moves the Image to a new location. Note: Either the 'to' or 'by' parameter is required; if both parameters are defined, only the to value is used.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3373">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3379">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3385">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3373 ">
+                        <p class="p">to</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3379 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Units</p>
+
+                        <p class="p">
+                           <a class="xref" href="Page.html#d1e97303">Page</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Spread.html#d1e95877">Spread</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Layer.html#d1e95098">Layer</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3385 ">
+                        <p class="p description">The new location of the Image,in the format (x, y). Can accept: Array of 2 Units, Spread, Page or Layer. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3373 ">
+                        <p class="p">by</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3379 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="String.html#d1e3790">String</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3385 ">
+                        <p class="p description">The amount (in measurement units) to move the Image relative to its current position, in the format (x, y). (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118423">Varies <strong class="ph b clip_button">override</strong> (destinationPage:<em class="ph i">Page</em>)</p>
+
+         <p class="p description">Overrides a master page item and places the item on the document page as a new object.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3511">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3517">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3523">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3511 ">
+                        <p class="p">destinationPage</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3517 ">
+                        <p class="p">
+                           <a class="xref" href="Page.html#d1e97303">Page</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3523 ">
+                        <p class="p description">The document page that contains the master page item to override.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118447">Varies <strong class="ph b clip_button">place</strong> (fileName:<em class="ph i">File</em>, [showingOptions:<em class="ph i">Boolean</em>=Boolean], withProperties:<em class="ph i">Object</em>)</p>
+
+         <p class="p description">Places the file.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3593">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3599">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3605">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3593 ">
+                        <p class="p">fileName</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3599 ">
+                        <p class="p">
+                           <a class="xref" href="File.html#d1e5280">File</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3605 ">
+                        <p class="p description">The file to place</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3593 ">
+                        <p class="p">showingOptions</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3599 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3605 ">
+                        <p class="p description">Whether to display the import options dialog (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3593 ">
+                        <p class="p">withProperties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3599 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3605 ">
+                        <p class="p description">Initial values for properties of the placed object(s) (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118494">undefined <strong class="ph b clip_button">placeXML</strong> (using:<em class="ph i">XMLElement</em>)</p>
+
+         <p class="p description">Places XML content into the specified object. Note: Replaces any existing content.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3723">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3729">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3735">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3723 ">
+                        <p class="p">using</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3729 ">
+                        <p class="p">
+                           <a class="xref" href="XMLElement.html#d1e281317">XMLElement</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3735 ">
+                        <p class="p description">The XML element whose content you want to place.</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118512">undefined <strong class="ph b clip_button">redefineScaling</strong> (to:<em class="ph i">Array of Number</em>)</p>
+
+         <p class="p description">Apply an item's scaling to its content if possible.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3799">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3805">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3811">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3799 ">
+                        <p class="p">to</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3805 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of <a class="xref" href="Number.html#d1e4548">Number</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3811 ">
+                        <p class="p description">The scale factors to be left on the item.  The default is {1.0, 1.0}. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118532">undefined <strong class="ph b clip_button">reframe</strong> (in:<em class="ph i">Varies CoordinateSpaces BoundsKind:BoundingBoxLimits OrderedarraycontainingcoordinateSpace:CoordinateSpaces</em>, opposingCorners:<em class="ph i">Array of Varies</em>)</p>
+
+         <p class="p description">Move the bounding box of the page item</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3883">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3889">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e3895">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3883 ">
+                        <p class="p">in</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3889 ">
+                        <p class="p">
+                           <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.INNER_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PARENT_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PASTEBOARD_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.SPREAD_COORDINATES</p>
+
+                        <p class="p">BoundsKind:BoundingBoxLimits</p>
+
+                        <p class="p">OrderedarraycontainingcoordinateSpace:CoordinateSpaces</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3895 ">
+                        <p class="p description">The bounding box to resize. Can accept: CoordinateSpaces enumerator or Ordered array containing coordinateSpace:CoordinateSpaces enumerator, boundsKind:BoundingBoxLimits enumerator.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3883 ">
+                        <p class="p">opposingCorners</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3889 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of Varies</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e3895 ">
+                        <p class="p description">Opposing corners of new bounding box in the given coordinate space</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118577">undefined <strong class="ph b clip_button">remove</strong> ()</p>
+
+         <p class="p description">Deletes the Image.</p>
+
+         <p class="p methodName" id="d1e117350__d1e118582">undefined <strong class="ph b clip_button">removeOverride</strong> ()</p>
+
+         <p class="p description">Removes the override from a previously overridden master page item.</p>
+
+         <p class="p methodName" id="d1e117350__d1e118588">undefined <strong class="ph b clip_button">resize</strong> (in:<em class="ph i">Varies BoundingBoxLimits CoordinateSpaces BoundsKind:BoundingBoxLimits OrderedarraycontainingcoordinateSpace:CoordinateSpaces</em>, from:<em class="ph i">Array of Varies AnchorPoint AnchorPoints  2 Reals BoundingBoxLimitss CoordinateSpacess Arrays of 2 Reals LongIntegers</em>, by:<em class="ph i">ResizeMethods</em>, values:<em class="ph i">Array of Varies  Reals ResizeConstraintss CoordinateSpacess</em>, [resizeIndividually:<em class="ph i">Boolean</em>=Boolean], [consideringRulerUnits:<em class="ph i">Boolean</em>=Boolean])</p>
+
+         <p class="p description">Resize the page item.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4038">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4044">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4050">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4038 ">
+                        <p class="p">in</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4044 ">
+                        <p class="p">
+                           <a class="xref" href="BoundingBoxLimits.html#d1e48901">BoundingBoxLimits</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">BoundingBoxLimits.GEOMETRIC_PATH_BOUNDS</p>
+
+                        <p class="p enumInPTable clip_button">BoundingBoxLimits.OUTER_STROKE_BOUNDS</p>
+
+                        <p class="p">
+                           <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.INNER_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PARENT_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PASTEBOARD_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.SPREAD_COORDINATES</p>
+
+                        <p class="p">BoundsKind:BoundingBoxLimits</p>
+
+                        <p class="p">OrderedarraycontainingcoordinateSpace:CoordinateSpaces</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4050 ">
+                        <p class="p description">The bounding box to resize. Can accept: CoordinateSpaces enumerator, BoundingBoxLimits enumerator or Ordered array containing coordinateSpace:CoordinateSpaces enumerator, boundsKind:BoundingBoxLimits enumerator.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4038 ">
+                        <p class="p">from</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4044 ">
+                        <p class="p">
+                           <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_RIGHT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.LEFT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.RIGHT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_RIGHT_ANCHOR</p>
+
+                        <p class="p">AnchorPoints<em class="ph i">
+                              <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Reals</p>
+
+                        <p class="p">BoundingBoxLimitss<em class="ph i">
+                              <a class="xref" href="BoundingBoxLimits.html#d1e48901">BoundingBoxLimits</a>
+                           </em>
+                        </p>
+
+                        <p class="p">CoordinateSpacess<em class="ph i">
+                              <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of Arrays of 2 Reals</p>
+
+                        <p class="p">LongIntegers</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4050 ">
+                        <p class="p description">The transform origin. Legal specifications: relative to bounding box: anchor | {anchor | {x,y}, bounds kind [, coordinate space]}; relative to coordinate space: {x,y} | {{x,y}[, coordinate space]}; relative to layout window ruler: {{x,y}, page index | bounds kind}. Can accept: Array of 2 Reals, AnchorPoint enumerator or Array of Arrays of 2 Reals, CoordinateSpaces enumerators, AnchorPoint enumerators, BoundingBoxLimits enumerators or Long Integers.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4038 ">
+                        <p class="p">by</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4044 ">
+                        <p class="p">
+                           <a class="xref" href="ResizeMethods.html#d1e48970">ResizeMethods</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">ResizeMethods.ADDING_CURRENT_DIMENSIONS_TO</p>
+
+                        <p class="p enumInPTable clip_button">ResizeMethods.MULTIPLYING_CURRENT_DIMENSIONS_BY</p>
+
+                        <p class="p enumInPTable clip_button">ResizeMethods.REPLACING_CURRENT_DIMENSIONS_WITH</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4050 ">
+                        <p class="p description">How the current dimensions are affected by the given values</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4038 ">
+                        <p class="p">values</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4044 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  Reals</p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of ResizeConstraintss<em class="ph i">
+                              <a class="xref" href="ResizeConstraints.html#d1e48936">ResizeConstraints</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of CoordinateSpacess<em class="ph i">
+                              <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                           </em>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4050 ">
+                        <p class="p description">The width and height values. Legal dimensions specifications: {x, y [, coordinate space]}, {x, resize constraint [, coordinate space]}, or {resize constraint, y [, coordinate space]}; where x and y are real numbers and coordinate space is used to determine _only_ the unit of length for x and y; coordinate space is ignored for the 'current dimensions times' resize method). Can accept: Array of Reals, ResizeConstraints enumerators or CoordinateSpaces enumerators.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4038 ">
+                        <p class="p">resizeIndividually</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4044 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4050 ">
+                        <p class="p description">If false and multiple page items are targeted, the new dimensions are attained only by moving the individual items rather than resizing them. (Optional)</p>
+
+                        <p class="p"> (default: true)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4038 ">
+                        <p class="p">consideringRulerUnits</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4044 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4050 ">
+                        <p class="p description">If true then a ruler location is interpreted using ruler units rather than points. The default value is false. This parameter has no effect unless the reference point is specified relative to a page. (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118745">Varies <strong class="ph b clip_button">resolve</strong> (location:<em class="ph i">Array of Varies AnchorPoint AnchorPoints  2 Reals BoundingBoxLimitss CoordinateSpacess Arrays of 2 Reals LongIntegers</em>, in:<em class="ph i">CoordinateSpaces</em>, [consideringRulerUnits:<em class="ph i">Boolean</em>=Boolean])</p>
+
+         <p class="p description">Get the coordinates of the given location in the specified coordinate system.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4397">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4403">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4409">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4397 ">
+                        <p class="p">location</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4403 ">
+                        <p class="p">
+                           <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_RIGHT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.LEFT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.RIGHT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_RIGHT_ANCHOR</p>
+
+                        <p class="p">AnchorPoints<em class="ph i">
+                              <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Reals</p>
+
+                        <p class="p">BoundingBoxLimitss<em class="ph i">
+                              <a class="xref" href="BoundingBoxLimits.html#d1e48901">BoundingBoxLimits</a>
+                           </em>
+                        </p>
+
+                        <p class="p">CoordinateSpacess<em class="ph i">
+                              <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of Arrays of 2 Reals</p>
+
+                        <p class="p">LongIntegers</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4409 ">
+                        <p class="p description">The location requested. Can accept: Array of 2 Reals, AnchorPoint enumerator or Array of Arrays of 2 Reals, CoordinateSpaces enumerators, AnchorPoint enumerators, BoundingBoxLimits enumerators or Long Integers.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4397 ">
+                        <p class="p">in</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4403 ">
+                        <p class="p">
+                           <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.INNER_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PARENT_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PASTEBOARD_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.SPREAD_COORDINATES</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4409 ">
+                        <p class="p description">The coordinate space to use.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4397 ">
+                        <p class="p">consideringRulerUnits</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4403 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4409 ">
+                        <p class="p description">If true then a ruler location is interpreted using ruler units rather than points. The default value is false. This parameter has no effect unless the reference point is specified relative to a page. (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118830">
+            <a class="xref" href="Asset.html#d1e135077">Asset</a>
+            <strong class="ph b clip_button">store</strong> (using:<em class="ph i">Library</em>, withProperties:<em class="ph i">Object</em>)</p>
+
+         <p class="p description">Stores the object in the specified library.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4622">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4628">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4634">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4622 ">
+                        <p class="p">using</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4628 ">
+                        <p class="p">
+                           <a class="xref" href="Library.html#d1e134549">Library</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4634 ">
+                        <p class="p description">The library in which to store the object.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4622 ">
+                        <p class="p">withProperties</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4628 ">
+                        <p class="p">
+                           <a class="xref" href="Object.html#d1e538">Object</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4634 ">
+                        <p class="p description">Initial values for properties of the new Image (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e118863">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSource</strong> ()</p>
+
+         <p class="p description">Generates a string which, if executed, will return the Image.</p>
+
+         <p class="p methodName" id="d1e117350__d1e118873">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">toSpecifier</strong> ()</p>
+
+         <p class="p description">Retrieves the object specifier.</p>
+
+         <p class="p methodName" id="d1e117350__d1e118883">undefined <strong class="ph b clip_button">transform</strong> (in:<em class="ph i">CoordinateSpaces</em>, from:<em class="ph i">Array of Varies AnchorPoint AnchorPoints  2 Reals BoundingBoxLimitss CoordinateSpacess Arrays of 2 Reals LongIntegers</em>, withMatrix:<em class="ph i">Array of Varies  6 Reals TransformationMatrix</em>, replacingCurrent:<em class="ph i">Array of Varies  MatrixContent enumerators MatrixContent LongInteger</em>, [consideringRulerUnits:<em class="ph i">Boolean</em>=Boolean])</p>
+
+         <p class="p description">Transform the page item.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4763">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4769">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e4775">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4763 ">
+                        <p class="p">in</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4769 ">
+                        <p class="p">
+                           <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.INNER_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PARENT_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PASTEBOARD_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.SPREAD_COORDINATES</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4775 ">
+                        <p class="p description">The coordinate space to use</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4763 ">
+                        <p class="p">from</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4769 ">
+                        <p class="p">
+                           <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.BOTTOM_RIGHT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.LEFT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.RIGHT_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_CENTER_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_LEFT_ANCHOR</p>
+
+                        <p class="p enumInPTable clip_button">AnchorPoint.TOP_RIGHT_ANCHOR</p>
+
+                        <p class="p">AnchorPoints<em class="ph i">
+                              <a class="xref" href="AnchorPoint.html#d1e61093">AnchorPoint</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  2 Reals</p>
+
+                        <p class="p">BoundingBoxLimitss<em class="ph i">
+                              <a class="xref" href="BoundingBoxLimits.html#d1e48901">BoundingBoxLimits</a>
+                           </em>
+                        </p>
+
+                        <p class="p">CoordinateSpacess<em class="ph i">
+                              <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                           </em>
+                        </p>
+
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of Arrays of 2 Reals</p>
+
+                        <p class="p">LongIntegers</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4775 ">
+                        <p class="p description">The temporary origin during the transformation. Can accept: Array of 2 Reals, AnchorPoint enumerator or Array of Arrays of 2 Reals, CoordinateSpaces enumerators, AnchorPoint enumerators, BoundingBoxLimits enumerators or Long Integers.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4763 ">
+                        <p class="p">withMatrix</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4769 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  6 Reals</p>
+
+                        <p class="p">
+                           <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4775 ">
+                        <p class="p description">Transform matrix. Can accept: Array of 6 Reals or TransformationMatrix.</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4763 ">
+                        <p class="p">replacingCurrent</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4769 ">
+                        <p class="p">
+                           <a class="xref" href="Array.html#d1e835">Array</a> of  MatrixContent enumerators</p>
+
+                        <p class="p">
+                           <a class="xref" href="MatrixContent.html#d1e48843">MatrixContent</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">MatrixContent.ROTATION_VALUE</p>
+
+                        <p class="p enumInPTable clip_button">MatrixContent.SCALE_VALUES</p>
+
+                        <p class="p enumInPTable clip_button">MatrixContent.SHEAR_VALUE</p>
+
+                        <p class="p enumInPTable clip_button">MatrixContent.TRANSLATION_VALUES</p>
+
+                        <p class="p">LongInteger</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4775 ">
+                        <p class="p description">Transform components to consider; providing this optional parameter causes the target's existing transform components to be replaced with new values.  Without this parameter, the given matrix is concatenated onto the target's existing transform combining the effect of the two. Can accept: MatrixContent enumerator, Array of MatrixContent enumerators or Long Integer. (Optional)</p>
+
+                     </td>
+
+                  </tr>
+
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4763 ">
+                        <p class="p">consideringRulerUnits</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4769 ">
+                        <p class="p">
+                           <a class="xref" href="Boolean.html#d1e4783">Boolean</a>
+                        </p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e4775 ">
+                        <p class="p description">If true then a ruler based origin is interpreted using ruler units rather than points. The default value is false. This parameter has no effect unless the reference point is specified relative to a page. (Optional)</p>
+
+                        <p class="p"> (default: false)</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+         <p class="p methodName" id="d1e117350__d1e119013">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">transformAgain</strong> ()</p>
+
+         <p class="p description">Transforms the Image using the last transformation performed on any object. Transformations include moving, rotating, shearing, scaling, and flipping. </p>
+
+         <p class="p methodName" id="d1e117350__d1e119025">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">transformAgainIndividually</strong> ()</p>
+
+         <p class="p description">Transforms the Image using the last transformation performed on any Image. Transformations include moving, rotating, shearing, scaling, and flipping. </p>
+
+         <p class="p methodName" id="d1e117350__d1e119037">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">transformSequenceAgain</strong> ()</p>
+
+         <p class="p description">Transforms the Image using the last sequence of transform operations performed on any single object or performed at the same time on any group of objects. Transformations include moving, rotating, shearing, scaling, and flipping.</p>
+
+         <p class="p methodName" id="d1e117350__d1e119049">
+            <a class="xref" href="String.html#d1e3790">String</a>
+            <strong class="ph b clip_button">transformSequenceAgainIndividually</strong> ()</p>
+
+         <p class="p description">Transforms the Image using the last sequence of transformations performed on any single object or performed at the same time on any group of objects. Transformations include moving, rotating, shearing, scaling, and flipping.</p>
+
+         <p class="p methodName" id="d1e117350__d1e119061">
+            <a class="xref" href="TransformationMatrix.html#d1e128887">TransformationMatrix</a>
+            <strong class="ph b clip_button">transformValuesOf</strong> (in:<em class="ph i">CoordinateSpaces</em>)</p>
+
+         <p class="p description">Get the transformation values of the page item.</p>
+
+         
+<div class="tablenoborder"><table cellpadding="4" cellspacing="0" summary="" class="table parameterTable" frame="border" border="1" rules="all"><colgroup><col style="width:30%" /><col style="width:10%" /><col style="width:60%" /></colgroup><thead class="thead" style="text-align:left;">
+                  <tr class="row">
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e5118">
+                        <p class="p">Parameter</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e5124">
+                        <p class="p">Type</p>
+
+                     </th>
+
+                     <th class="entry cellrowborder" style="vertical-align:top;" id="d636248e5130">
+                        <p class="p">Description</p>
+
+                     </th>
+
+                  </tr>
+
+               </thead>
+<tbody class="tbody">
+                  <tr class="row">
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e5118 ">
+                        <p class="p">in</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e5124 ">
+                        <p class="p">
+                           <a class="xref" href="CoordinateSpaces.html#d1e48785">CoordinateSpaces</a>
+                        </p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.INNER_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PARENT_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.PASTEBOARD_COORDINATES</p>
+
+                        <p class="p enumInPTable clip_button">CoordinateSpaces.SPREAD_COORDINATES</p>
+
+                     </td>
+
+                     <td class="entry cellrowborder" style="vertical-align:top;" headers="d636248e5130 ">
+                        <p class="p description">The coordinate space to use</p>
+
+                     </td>
+
+                  </tr>
+
+               </tbody>
+</table>
+</div>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Object of</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="ClippingPathSettings.html#d1e146723">ClippingPathSettings</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ContentTransparencySetting.html#d1e176003">ContentTransparencySetting</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="FillTransparencySetting.html#d1e174020">FillTransparencySetting</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="GraphicLayerOption.html#d1e146979">GraphicLayerOption</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="ImageIOPreference.html#d1e146601">ImageIOPreference</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="StrokeTransparencySetting.html#d1e173770">StrokeTransparencySetting</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TextWrapPreference.html#d1e130653">TextWrapPreference</a>.parent</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="TransparencySetting.html#d1e173519">TransparencySetting</a>.parent</p>
+
+      </div>
+
+      <div class="section"><h2 class="title sectiontitle">Return</h2>
+         
+         <p class="p noMargin">
+            <a class="xref" href="Image.html#d1e117350">Image</a>.<a class="xref" href="Image.html#d1e117350__d1e118301">getElements</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119131">anyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119151">everyItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119339">nextItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119362">previousItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119207">itemByID</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119174">item</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119108">[]</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119230">itemByName</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119253">itemByRange</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119163">firstItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119318">lastItem</a>()</p>
+
+         <p class="p noMargin">
+            <a class="xref" href="Images.html#d1e119089">Images</a>.<a class="xref" href="Images.html#d1e119089__d1e119328">middleItem</a>()</p>
+
+      </div>
+
+   </div>
+
+<div class="related-links">
+<div class="familylinks">
+<div class="parentlink"><strong>Parent topic:</strong> <a class="link" href="PageItem.html">PageItem</a></div>
+</div>
+</div></body>
+</html>
